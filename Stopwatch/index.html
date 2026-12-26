@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cronômetro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="stopwatch">
+
+        <header class="header">
+            <div class="icon">◷</div>
+            <h1>Cronômetro</h1>
+            <p>Controle o tempo com precisão.</p>
+        </header>
+
+        <section class="timer-container">
+
+            <p class="timer-label">Tempo decorrido</p>
+
+            <div class="timer">
+                <span id="minutes"></span>
+                <span class="separator">:</span>
+                <span id="seconds"></span>
+                <span class="milliseconds-separator">.</span>
+                <span id="milliseconds"></span>
+            </div>
+
+            <div class="timer-status">
+                <span class="status-indicator"></span>
+                <span id="status">Pronto para iniciar</span>
+            </div>
+
+        </section>
+
+        <section class="controls">
+
+            <button id="startButton" class="btn btn-start" type="button">
+                Iniciar
+                <span>▶</span>
+            </button>
+
+            <div class="secondary-controls">
+
+                <button id="pauseButton" class="btn btn-secondary" type="button">
+                    Pausar
+                    <span>Ⅱ</span>
+                </button>
+
+                <button id="resetButton" class="btn btn-secondary" type="button">
+                    Zerar
+                    <span>↻</span>
+                </button>
+
+            </div>
+
+        </section>
+
+        <footer>
+            Desenvolvido com JavaScript
+        </footer>
+
+    </main>
+
+    <script src="index.js"></script>
+
+</body>
+</html>
