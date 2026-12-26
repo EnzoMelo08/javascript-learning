@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Gorjeta</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <main class="calculator" oninput="update()">
+
+        <header class="header">
+            <div class="icon">✳</div>
+            <h1>Calculadora de Gorjeta</h1>
+            <p>Divida a conta de maneira simples e rápida.</p>
+        </header>
+
+        <section class="section">
+
+            <div class="bill">
+                <label for="yourBill">Valor da conta</label>
+                <input
+                    type="number"
+                    placeholder="Digite o valor da conta"
+                    id="yourBill"
+                    min="0"
+                    step="0.01"
+                >
+            </div>
+
+            <div class="input-group">
+                <div class="space-between">
+                    <label for="tipInput">Porcentagem da gorjeta</label>
+                    <span id="tipPercent">0 %</span>
+                </div>
+
+                <input
+                    type="range"
+                    value="0"
+                    min="0"
+                    max="100"
+                    id="tipInput"
+                    class="range"
+                >
+            </div>
+
+            <div class="space-between info-row">
+                <span>Valor da gorjeta</span>
+                <span id="tipValue">R$ 0,00</span>
+            </div>
+
+            <hr>
+
+            <div class="space-between total">
+                <span>Total da conta</span>
+                <span id="totalWithTip">R$ 0,00</span>
+            </div>
+
+        </section>
+
+        <section class="section">
+
+            <div class="input-group">
+                <div class="space-between">
+                    <label for="splitInput">Dividir entre</label>
+                    <span id="splitValue">1 pessoa</span>
+                </div>
+
+                <input
+                    type="range"
+                    min="1"
+                    max="10"
+                    value="1"
+                    id="splitInput"
+                    class="range"
+                >
+            </div>
+
+            <div class="result-container">
+                <p>Valor por pessoa</p>
+                <h2 id="billEach">R$ 0,00</h2>
+            </div>
+
+        </section>
+
+        <footer>
+            Desenvolvido com JavaScript
+        </footer>
+
+    </main>
+
+    <script src="index.js"></script>
+
+</body>
+</html>
