@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Senhas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="password-generator">
+
+        <header class="header">
+            <div class="icon">✳</div>
+            <h1>Gerador de Senhas</h1>
+            <p>Crie senhas fortes e seguras em segundos.</p>
+        </header>
+
+        <section class="password-container">
+
+            <label for="password">Sua senha</label>
+
+            <div class="password-display">
+                <input
+                    type="text"
+                    id="password"
+                    placeholder="Sua senha aparecerá aqui"
+                    readonly
+                >
+
+                <button id="copyButton" class="copy-button" type="button" title="Copiar senha">
+                    ⧉
+                </button>
+            </div>
+
+            <p class="password-hint">Sua senha gerada aparecerá neste campo.</p>
+
+        </section>
+
+        <section class="settings">
+
+            <div class="section-title">
+                <h2>Personalize sua senha</h2>
+            </div>
+
+            <div class="length-container">
+
+                <div class="space-between">
+                    <label for="passwordLength">Tamanho da senha</label>
+                    <span id="lengthValue">12</span>
+                </div>
+
+                <input
+                    type="range"
+                    id="passwordLength"
+                    min="4"
+                    max="32"
+                    value="12"
+                    class="range"
+                >
+
+                <div class="range-labels">
+                    <span>4 caracteres</span>
+                    <span>32 caracteres</span>
+                </div>
+
+            </div>
+
+            <div class="options-container">
+
+                <p class="options-title">Tipos de caracteres</p>
+
+                <label class="option">
+                    <input type="checkbox" id="uppercase" checked>
+                    <span class="custom-checkbox"></span>
+                    <span>Letras maiúsculas (A-Z)</span>
+                </label>
+
+                <label class="option">
+                    <input type="checkbox" id="lowercase" checked>
+                    <span class="custom-checkbox"></span>
+                    <span>Letras minúsculas (a-z)</span>
+                </label>
+
+                <label class="option">
+                    <input type="checkbox" id="numbers" checked>
+                    <span class="custom-checkbox"></span>
+                    <span>Números (0-9)</span>
+                </label>
+
+                <label class="option">
+                    <input type="checkbox" id="symbols">
+                    <span class="custom-checkbox"></span>
+                    <span>Símbolos (!@#$%&*)</span>
+                </label>
+
+            </div>
+
+        </section>
+
+        <button id="generateButton" class="generate-button" type="button">
+            Gerar senha
+            <span>→</span>
+        </button>
+
+        <footer>
+            Desenvolvido com JavaScript
+        </footer>
+
+    </main>
+
+    <script src="index.js"></script>
+
+</body>
+</html>
