@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Tarefas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="todo-app">
+
+        <header class="header">
+            <div class="icon">✓</div>
+            <h1>Lista de Tarefas</h1>
+            <p>Organize suas atividades e acompanhe seu progresso.</p>
+        </header>
+
+        <section class="task-form">
+
+            <label for="taskInput">Nova tarefa</label>
+
+            <div class="input-container">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="O que você precisa fazer?"
+                    autocomplete="off"
+                >
+
+                <button id="addTaskButton" type="button" aria-label="Adicionar tarefa">
+                    +
+                </button>
+            </div>
+
+        </section>
+
+        <section class="task-summary">
+
+            <div class="summary-info">
+                <span class="summary-label">Total de tarefas</span>
+                <span id="totalTasks" class="summary-value">0</span>
+            </div>
+
+            <div class="summary-info">
+                <span class="summary-label">Concluídas</span>
+                <span id="completedTasks" class="summary-value">0</span>
+            </div>
+
+            <div class="summary-info">
+                <span class="summary-label">Pendentes</span>
+                <span id="pendingTasks" class="summary-value">0</span>
+            </div>
+
+        </section>
+
+        <section class="tasks-section">
+
+            <div class="section-header">
+                <h2>Minhas tarefas</h2>
+                <span id="taskCount">0 tarefas</span>
+            </div>
+
+            <div class="filters">
+
+                <button class="filter-button active" id="allTasks" type="button">
+                    Todas
+                </button>
+
+                <button class="filter-button" id="pendingFilter" type="button">
+                    Pendentes
+                </button>
+
+                <button class="filter-button" id="completedFilter" type="button">
+                    Concluídas
+                </button>
+
+            </div>
+
+            <ul id="taskList" class="task-list">
+
+                <!-- As tarefas serão adicionadas pelo JavaScript -->
+
+            </ul>
+
+            <div id="emptyMessage" class="empty-message">
+                <span class="empty-icon">✓</span>
+                <h3>Nenhuma tarefa por aqui</h3>
+                <p>Adicione uma nova tarefa para começar.</p>
+            </div>
+
+        </section>
+
+        <footer>
+            Desenvolvido com JavaScript
+        </footer>
+
+    </main>
+
+    <script src="index.js"></script>
+
+</body>
+</html>
